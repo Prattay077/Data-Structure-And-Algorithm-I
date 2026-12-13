@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="One concept. One clear solution."><title>One concept. One clear solution.</title>
+<defs><linearGradient id="base"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#2F3640"/></linearGradient></defs>
+<rect width="1200" height="150" rx="18" fill="url(#base)"/>
+<path d="M0 22 Q300 5 600 22 T1200 22" stroke="#34D399" stroke-width="2" fill="none" opacity=".7"><animate attributeName="d" values="M0 22 Q300 5 600 22 T1200 22;M0 22 Q300 39 600 22 T1200 22;M0 22 Q300 5 600 22 T1200 22" dur="10s" repeatCount="indefinite"/></path>
+<text x="600" y="87" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#F0F6FC">One concept. One clear solution.</text>
+<text x="600" y="120" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="2" fill="#A78BFA">UNDERSTAND • PRACTICE • REFINE</text></svg>
